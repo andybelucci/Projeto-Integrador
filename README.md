@@ -23,6 +23,11 @@ API RESTful para gerenciamento de Produtos, Fornecedores e suas associações (r
 - `POST /api/products`
 - `PUT /api/products/:id`
 
+- ### Endpoints (Fornecedores)
+
+- `POST /api/suppliers`
+- `PUT /api/suppliers`
+
 Exemplo de payload para produto:
 
 ```json
